@@ -18,7 +18,7 @@ A **platinum ring for men** also carries significant value beyond its beauty. Pl
 
 Men today are drawn to platinum because it stands out in a subtle yet powerful way. It doesn’t need to shine excessively to make a statement; its quiet brilliance and rarity do all the talking. Whether it’s an engagement ring, wedding band, or a milestone anniversary gift, platinum remains a symbol of class, confidence, and commitment.
 
-You can browse stunning designs of a [[platinum ring for men](https://www.jewelove.us/collections/platinum-ring-for-men)](https://www.jewelove.us/collections/platinum-ring-for-men) that reflect boldness, style, and sophistication—all crafted with impeccable precision and care.
+You can browse stunning designs of a [platinum ring for men](https://www.jewelove.us/collections/platinum-ring-for-men) that reflect boldness, style, and sophistication—all crafted with impeccable precision and care.
 
 ### Platinum vs. Other Metals: Why Platinum Reigns Supreme
 
