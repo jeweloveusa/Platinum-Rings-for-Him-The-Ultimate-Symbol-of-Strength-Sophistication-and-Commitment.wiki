@@ -8,7 +8,7 @@ Unlike gold or silver, platinum retains its natural white sheen without the need
 
 From sleek minimalist designs to bold modern bands, platinum effortlessly complements every style. Its neutral color enhances both formal and casual looks, making it a versatile accessory that can be worn every day with confidence.
 
-For those who appreciate timeless craftsmanship and modern aesthetics, you can explore a wide selection of [[platinum rings for him](https://www.jewelove.us/collections/platinum-rings-for-him)](https://www.jewelove.us/collections/platinum-rings-for-him) that blend elegance with durability, perfect for every occasion.
+For those who appreciate timeless craftsmanship and modern aesthetics, you can explore a wide selection of [platinum rings for him](https://www.jewelove.us/collections/platinum-rings-for-him) that blend elegance with durability, perfect for every occasion.
 
 ### The Unique Appeal of a Platinum Ring for Men
 
